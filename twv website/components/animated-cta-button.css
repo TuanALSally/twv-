@@ -1,0 +1,47 @@
+.cta-button-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem; /* 12px */
+  padding: 0.75rem 1.5rem; /* 12px 24px */
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-radius: 0.375rem; /* 6px */
+  font-weight: 500;
+  font-size: 1rem; /* 16px */
+  line-height: 1.5rem; /* 24px */
+  text-decoration: none;
+  overflow: hidden;
+  position: relative;
+  height: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button-container:hover {
+  background-color: hsl(var(--primary) / 0.9);
+}
+
+.text-rotator {
+  height: 1.5em;
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.text-rotator .text-item {
+  display: block;
+  animation: rotate-text 3s infinite linear;
+  line-height: 1.5em;
+}
+
+@keyframes rotate-text {
+  0% {
+    transform: translateY(0);
+  }
+  80% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-1.5em);
+  }
+}

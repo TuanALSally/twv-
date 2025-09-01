@@ -1,0 +1,616 @@
+
+[
+  {
+    "id": "ancient-wonders",
+    "destination": "Sri Lanka",
+    "title": "Ancient Wonders",
+    "description": "Explore ancient cities, temples, and cultural sites on this historic journey.",
+    "prices": {
+      "threeStar": 2200,
+      "fourStar": 2500,
+      "fiveStar": 3000
+    },
+    "videoUrl": "https://videos.pexels.com/video-files/10074280/10074280-hd_1920_1080_30fps.mp4",
+    "heroVideoUrl": "https://videos.pexels.com/video-files/4038148/4038148-hd_1920_1080_30fps.mp4",
+    "createdAt": "2023-10-01T10:00:00Z",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1590326815344-31b34a4a15ef",
+        "hint": "temple ruins"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598818382897-cb1cf335d5d8",
+        "hint": "buddhist statue"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600194725339-c56149474586",
+        "hint": "ancient architecture"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1587789220936-345f5a983489",
+        "hint": "sigiriya rock"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1519415694348-1ac4201d1712",
+        "hint": "kandy temple"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1588133539899-59c3e604f329",
+        "hint": "galle fort"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Colombo & Transfer to Sigiriya",
+        "description": "Arrive at Bandaranaike International Airport, meet your guide, and transfer to your hotel in Sigiriya.",
+        "points": [
+          {
+            "value": "Relax and acclimate to the new time zone."
+          },
+          {
+            "value": "Evening at leisure."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Sigiriya Rock & Dambulla Cave Temple",
+        "description": "Climb the iconic Sigiriya Rock Fortress and explore the ancient Dambulla Cave Temple.",
+        "points": [
+          {
+            "value": "Ascend the 1200 steps to the top of Sigiriya."
+          },
+          {
+            "value": "Discover ancient Buddhist murals in Dambulla."
+          },
+          {
+            "value": "UNESCO World Heritage sites visit."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Polonnaruwa Ancient City",
+        "description": "Journey back in time with a tour of Polonnaruwa's well-preserved ruins.",
+        "points": [
+          {
+            "value": "Cycle through the vast archaeological park."
+          },
+          {
+            "value": "Visit the Royal Palace and Gal Vihara."
+          },
+          {
+            "value": "Learn about the Chola dynasty's influence."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Kandy & The Temple of the Tooth",
+        "description": "Travel to Kandy, the last royal capital, and visit its most sacred sites.",
+        "points": [
+          {
+            "value": "Visit the sacred Temple of the Tooth Relic."
+          },
+          {
+            "value": "Enjoy a vibrant cultural dance performance."
+          },
+          {
+            "value": "Stroll around the scenic Kandy Lake."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Enjoy a final Sri Lankan breakfast before transferring to the airport.",
+        "points": [
+          {
+            "value": "Last minute souvenir shopping."
+          },
+          {
+            "value": "Transfer to Bandaranaike International Airport."
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      { "value": "Accommodation in your chosen hotel category" },
+      { "value": "Daily breakfast" },
+      { "value": "All transfers in a private, air-conditioned vehicle" },
+      { "value": "Services of an English-speaking chauffeur guide" },
+      { "value": "Entrance fees to all sites mentioned" }
+    ],
+    "exclusions": [
+      { "value": "International airfare" },
+      { "value": "Lunches, dinners, and beverages" },
+      { "value": "Visa fees for Sri Lanka" },
+      { "value": "Tips and personal expenses" }
+    ]
+  },
+  {
+    "id": "beach-bliss",
+    "destination": "Sri Lanka",
+    "title": "Beach Bliss",
+    "description": "Relax on pristine beaches and enjoy water sports in the southern coast.",
+    "prices": {
+      "threeStar": 1700,
+      "fourStar": 2000,
+      "fiveStar": 2400
+    },
+    "videoUrl": "https://videos.pexels.com/video-files/4038148/4038148-hd_1920_1080_30fps.mp4",
+    "heroVideoUrl": "https://videos.pexels.com/video-files/7567345/7567345-hd_1920_1080_25fps.mp4",
+    "createdAt": "2023-10-02T10:00:00Z",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1509280951623-4a17406f8683",
+        "hint": "palm trees beach"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1589262372552-998a6c88e36d",
+        "hint": "ocean waves"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1510006851064-e657df975ab4",
+        "hint": "tropical sunset"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528826463942-708a183e6b81",
+        "hint": "beach surfing"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1579488349942-81c4755c38a3",
+        "hint": "beach town"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582266255765-fa5cf1a1d501",
+        "hint": "whale watching"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival & Transfer to Bentota",
+        "description": "Arrive in Colombo and transfer to your beachfront resort in Bentota.",
+        "points": [
+          {
+            "value": "Enjoy the sun, sand, and sea."
+          },
+          {
+            "value": "Day of leisure to relax and unwind."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Water Sports & Relaxation",
+        "description": "Enjoy a full day of thrilling water sports or simply relax by the pool.",
+        "points": [
+          {
+            "value": "Options include jet-skiing, windsurfing, or banana boat rides."
+          },
+          {
+            "value": "Relax by the pool or on the beach."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Galle Fort Exploration",
+        "description": "Take a day trip to the historic Galle Fort, a UNESCO World Heritage site.",
+        "points": [
+          {
+            "value": "Wander through charming cobblestone streets."
+          },
+          {
+            "value": "Explore colonial-era buildings and chic boutiques."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Madu River Safari",
+        "description": "Embark on a scenic boat safari along the Madu River.",
+        "points": [
+          {
+            "value": "Explore dense mangrove forests."
+          },
+          {
+            "value": "Visit a local cinnamon island."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Enjoy a final beachside breakfast before heading to the airport.",
+        "points": [
+          {
+            "value": "Last chance for a dip in the ocean."
+          },
+          {
+            "value": "Transfer to the airport for your flight home."
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+        { "value": "Beachfront resort accommodation" },
+        { "value": "Daily breakfast" },
+        { "value": "Madu River safari fees" },
+        { "value": "Galle Fort guided tour" }
+    ],
+    "exclusions": [
+        { "value": "International flights" },
+        { "value": "Water sports equipment rental fees" },
+        { "value": "Lunches and dinners" }
+    ]
+  },
+  {
+    "id": "cultural-immersion-bali",
+    "destination": "Bali",
+    "title": "Cultural Immersion",
+    "description": "Discover Balinese traditions, arts, and crafts in the heart of Indonesia.",
+    "prices": {
+      "threeStar": 1500,
+      "fourStar": 1800,
+      "fiveStar": 2200
+    },
+    "videoUrl": "https://videos.pexels.com/video-files/3877118/3877118-hd_1920_1080_25fps.mp4",
+    "heroVideoUrl": "https://videos.pexels.com/video-files/1796593/1796593-hd_1920_1080_25fps.mp4",
+    "createdAt": "2023-10-03T10:00:00Z",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+        "hint": "bali temple"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559628209-54d6383a8532",
+        "hint": "rice terraces"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1552276532-6091b5c03561",
+        "hint": "traditional dance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596622723222-293d5a47e455",
+        "hint": "ubud market"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1577717903315-1691ae25ab3f",
+        "hint": "balinese offerings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1508193233222-add48a97b204",
+        "hint": "yoga retreat"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Ubud",
+        "description": "Arrive at Ngurah Rai International Airport and transfer to your hotel in Ubud, the cultural heart of Bali.",
+        "points": [
+          {
+            "value": "Settle in and enjoy the serene atmosphere."
+          },
+          {
+            "value": "Explore the local market in the evening."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Art Villages & Tegalalang Rice Terraces",
+        "description": "Explore the art villages around Ubud and visit the stunning Tegalalang Rice Terraces.",
+        "points": [
+          {
+            "value": "Visit villages known for woodcarving, silversmithing, and painting."
+          },
+          {
+            "value": "Take iconic photos at the rice terraces."
+          },
+          {
+            "value": "Enjoy a coffee at a local plantation."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Balinese Cooking Class & Temple Visit",
+        "description": "Learn the secrets of Balinese cuisine and visit the holy water temple.",
+        "points": [
+          {
+            "value": "Participate in a hands-on cooking class."
+          },
+          {
+            "value": "Visit Tirta Empul for a spiritual cleansing ritual."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Ubud Monkey Forest & Kecak Dance",
+        "description": "Visit the sacred Ubud Monkey Forest and witness a captivating Kecak fire dance.",
+        "points": [
+          {
+            "value": "Interact with the playful macaques."
+          },
+          {
+            "value": "Experience an enchanting traditional performance."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Enjoy a final Balinese breakfast before your transfer to the airport.",
+        "points": [
+          {
+            "value": "Last minute shopping for crafts."
+          },
+          {
+            "value": "Transfer to the airport for your flight."
+          }
+        ]
+      }
+    ],
+     "inclusions": [
+      { "value": "Boutique hotel accommodation in Ubud" },
+      { "value": "Daily breakfast" },
+      { "value": "Balinese cooking class" },
+      { "value": "Entrance to Tegalalang and Tirta Empul" },
+      { "value": "Kecak dance performance ticket" }
+    ],
+    "exclusions": [
+      { "value": "International airfare" },
+      { "value": "Lunches and dinners" },
+      { "value": "Personal expenses" }
+    ]
+  },
+  {
+    "id": "luxury-escape-maldives",
+    "destination": "Maldives",
+    "title": "Luxury Escape",
+    "description": "Indulge in overwater bungalows and gourmet dining in a tropical paradise.",
+    "prices": {
+      "threeStar": 4500,
+      "fourStar": 5000,
+      "fiveStar": 6000
+    },
+    "videoUrl": "https://videos.pexels.com/video-files/4061528/4061528-hd_1920_1080_25fps.mp4",
+    "heroVideoUrl": "https://videos.pexels.com/video-files/2099495/2099495-hd_1920_1080_25fps.mp4",
+    "createdAt": "2023-10-04T10:00:00Z",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+        "hint": "overwater bungalow"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1573539863154-8a54942e5124",
+        "hint": "tropical island"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590523286997-1271597019a5",
+        "hint": "clear water"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1569309852263-8a4a5585b463",
+        "hint": "luxury resort"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+        "hint": "beach dinner"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578358431908-14441551a141",
+        "hint": "snorkeling trip"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Malé & Seaplane Transfer",
+        "description": "Arrive at Velana International Airport and take a breathtaking seaplane transfer to your resort.",
+        "points": [
+          {
+            "value": "Settle into your luxurious overwater bungalow."
+          },
+          {
+            "value": "Enjoy stunning views of the Indian Ocean."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Snorkeling & Water Sports",
+        "description": "Discover the vibrant house reef with a snorkeling adventure right from your villa.",
+        "points": [
+          {
+            "value": "Explore the colorful coral and marine life."
+          },
+          {
+            "value": "Enjoy complimentary non-motorized water sports like kayaking or paddleboarding."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Spa Day & Sunset Cruise",
+        "description": "Indulge in a rejuvenating spa treatment and enjoy a romantic sunset cruise.",
+        "points": [
+          {
+            "value": "Pamper yourself with a Balinese massage."
+          },
+          {
+            "value": "Sip champagne and enjoy canapés as the sun sets."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Gourmet Dining Experience",
+        "description": "Enjoy a day of leisure before a private gourmet dinner on a secluded sandbank.",
+        "points": [
+          {
+            "value": "Relax on your private deck or by the infinity pool."
+          },
+          {
+            "value": "Savor a multi-course meal under the stars."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Savor one last breakfast overlooking the ocean before your departure.",
+        "points": [
+          {
+            "value": "Enjoy a final swim in the turquoise lagoon."
+          },
+          {
+            "value": "Take the seaplane transfer back to Malé."
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      { "value": "Overwater bungalow accommodation" },
+      { "value": "Return seaplane transfers from Malé" },
+      { "value": "Daily breakfast and dinner" },
+      { "value": "One sunset dolphin cruise" },
+      { "value": "Complimentary snorkeling gear" }
+    ],
+    "exclusions": [
+      { "value": "International flights" },
+      { "value": "Lunches" },
+      { "value": "Spa treatments" },
+      { "value": "Motorized water sports" }
+    ]
+  },
+  {
+    "id": "desert-safari-uae",
+    "destination": "UAE",
+    "title": "Desert Safari",
+    "description": "Experience thrilling desert adventures and rich cultural heritage.",
+    "prices": {
+      "threeStar": 2500,
+      "fourStar": 3000,
+      "fiveStar": 3800
+    },
+    "videoUrl": "https://videos.pexels.com/video-files/3802462/3802462-hd_1920_1080_30fps.mp4",
+    "heroVideoUrl": "https://videos.pexels.com/video-files/3254013/3254013-hd_1920_1080_25fps.mp4",
+    "createdAt": "2023-10-05T10:00:00Z",
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1522885973783-a9b0717293dc",
+        "hint": "desert dunes"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1588210378938-283862279ce8",
+        "hint": "camel riding"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1532664423085-339c9472314a",
+        "hint": "dubai skyline"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1612482819121-5a23253b8273",
+        "hint": "arabian night"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518684079-3c830dcef090",
+        "hint": "dubai mall"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523506300438-577a064b1348",
+        "hint": "sheikh zayed mosque"
+      }
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Dubai",
+        "description": "Arrive at Dubai International Airport and transfer to your hotel.",
+        "points": [
+          {
+            "value": "Settle into your modern hotel."
+          },
+          {
+            "value": "Evening at leisure to explore the Dubai Mall and see the fountain show."
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "title": "City Tour & Burj Khalifa",
+        "description": "Discover modern Dubai with a city tour and ascend the world's tallest building.",
+        "points": [
+          {
+            "value": "Visit the Dubai Marina, Palm Jumeirah, and Souk Madinat."
+          },
+          {
+            "value": "Get panoramic views from the Burj Khalifa observation deck."
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Evening Desert Safari",
+        "description": "Embark on a thrilling desert safari over the sand dunes.",
+        "points": [
+          {
+            "value": "Experience exhilarating dune bashing in a 4x4 vehicle."
+          },
+          {
+            "value": "Enjoy a traditional BBQ dinner, belly dancing, and Tanura show."
+          },
+          {
+            "value": "Go for a short camel ride and try sandboarding."
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Abu Dhabi Day Trip",
+        "description": "Take a full-day trip to the capital, Abu Dhabi.",
+        "points": [
+          {
+            "value": "Visit the magnificent Sheikh Zayed Grand Mosque."
+          },
+          {
+            "value": "See the luxurious Emirates Palace and the F1 circuit."
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Enjoy a final breakfast in Dubai before transferring to the airport.",
+        "points": [
+          {
+            "value": "Shop for last-minute souvenirs at the Gold Souk."
+          },
+          {
+            "value": "Transfer to the airport for your flight."
+          }
+        ]
+      }
+    ],
+    "inclusions": [
+      { "value": "Accommodation in your chosen hotel category in Dubai" },
+      { "value": "Daily breakfast" },
+      { "value": "Dubai city tour" },
+      { "value": "Burj Khalifa 'At the Top' ticket" },
+      { "value": "Evening desert safari with BBQ dinner" },
+      { "value": "Full-day Abu Dhabi tour" }
+    ],
+    "exclusions": [
+      { "value": "International flights" },
+      { "value": "UAE visa fees" },
+      { "value": "Lunches and some dinners" },
+      { "value": "Tourism Dirham fee" }
+    ]
+  }
+]
